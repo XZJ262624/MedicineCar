@@ -1,0 +1,1 @@
+#define Clock_GetMs() sim_clock

@@ -1,0 +1,20 @@
+# Local recovery archives, sandbox settings and workspace state
+/backups/
+.tmp/
+/.codex/
+/.theia/
+/ccs_workspace/
+/docs/*.json
+
+# CCS and Python generated files
+/ChassisPlatform/build/
+/ChassisPlatform/Debug/
+/ChassisPlatform/Release/
+/ChassisPlatform/.clangd
+/ChassisPlatform/.settings/
+__pycache__/
+*.pyc
+
+# Local copies of course materials and hardware manuals
+/document/hardware/
+/document/requirements/

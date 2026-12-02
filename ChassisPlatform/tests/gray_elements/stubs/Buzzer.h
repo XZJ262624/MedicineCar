@@ -1,0 +1,1 @@
+#define Buzzer_Beep() ((void)0)
